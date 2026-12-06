@@ -54,7 +54,7 @@ jobs:
           fi
 
     - name: Triển khai tới gh-output
-      uses: crazy-max/ghaction-github-pages@v5.0.0
+      uses: crazy-max/ghaction-github-pages@v5.1.0
       with:
         target_branch: gh-output-stats
         build_dir: dist
